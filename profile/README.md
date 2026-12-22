@@ -40,7 +40,7 @@ Cada servicio es dueño de sus datos: ninguno lee la base de otro. Cuando necesi
 | [MS-Mensajeria](https://github.com/Home-Rent-Solution/MS-Mensajeria) | 8087 | `db_mensajeria` | Mensajes y formulario de contacto |
 | [MS-Precios](https://github.com/Home-Rent-Solution/MS-Precios) | 8088 | `db_precios` | Precio por temporada (multiplicador sobre el precio base) |
 | [MS-Seguros](https://github.com/Home-Rent-Solution/MS-Seguros) | 8089 | `db_seguros` | Seguros asociados a una reserva |
-| [MS-Comentarios](https://github.com/Home-Rent-Solution/MS-Comentarios) | 8080 | `db_comentarios` | Reseñas y puntuaciones |
+| [MS-Comentarios](https://github.com/Home-Rent-Solution/MS-Comentarios) | 8080 | `db_comentarios` | Reseñas y puntuaciones; solo publica quien arrendó la propiedad (consulta a MS-Reservas) |
 | [API-Gateway](https://github.com/Home-Rent-Solution/API-Gateway) | 8090 | — | Punto de entrada único: enruta, valida el JWT y los permisos por rol, y reúne Swagger |
 | [Eureka](https://github.com/Home-Rent-Solution/Eureka) | 8761 | — | Registro y descubrimiento de servicios |
 
