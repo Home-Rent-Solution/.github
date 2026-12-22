@@ -34,9 +34,9 @@ Cada servicio es dueño de sus datos: ninguno lee la base de otro. Cuando necesi
 | [MS-Propiedades](https://github.com/Home-Rent-Solution/MS-Propiedades) | 8081 | `db_propiedades` | Catálogo de propiedades; antes de publicar, valida con MS-Anfitriones que el anfitrión esté verificado |
 | [MS-Anfitriones](https://github.com/Home-Rent-Solution/MS-Anfitriones) | 8082 | `db_anfitriones` | Perfil y verificación de anfitriones |
 | [MS-Inquilinos](https://github.com/Home-Rent-Solution/MS-Inquilinos) | 8083 | `db_inquilinos` | Perfil de inquilinos |
-| [MS-Reservas](https://github.com/Home-Rent-Solution/MS-Reservas) | 8084 | `db_reservas` | Reservas: consulta precio y disponibilidad, y publica eventos |
+| [MS-Reservas](https://github.com/Home-Rent-Solution/MS-Reservas) | 8084 | `db_reservas` | Reservas: calcula el total y publica `reserva.creada` y `reserva.cancelada` en RabbitMQ (con respaldo por Feign) |
 | [MS-Pagos](https://github.com/Home-Rent-Solution/MS-Pagos) | 8085 | `db_pagos` | Pagos con Webpay Plus (modo de prueba) |
-| [MS-Limpieza](https://github.com/Home-Rent-Solution/MS-Limpieza) | 8086 | `db_limpieza` | Limpiezas asociadas a cada reserva |
+| [MS-Limpieza](https://github.com/Home-Rent-Solution/MS-Limpieza) | 8086 | `db_limpieza` | Agenda la limpieza de cada reserva para su día de salida al recibir `reserva.creada`; el administrador la avanza desde el panel |
 | [MS-Mensajeria](https://github.com/Home-Rent-Solution/MS-Mensajeria) | 8087 | `db_mensajeria` | Mensajes y formulario de contacto |
 | [MS-Precios](https://github.com/Home-Rent-Solution/MS-Precios) | 8088 | `db_precios` | Precio por temporada (multiplicador sobre el precio base) |
 | [MS-Seguros](https://github.com/Home-Rent-Solution/MS-Seguros) | 8089 | `db_seguros` | Seguros asociados a una reserva |
